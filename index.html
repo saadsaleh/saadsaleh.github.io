@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Saad Saleh, PhD — Research Scientist working on neuromorphic computing, network systems, and computer architectures.">
+  <meta name="description" content="Saad Saleh, PhD — Research Scientist working on edge AI algorithms, signal processing, and energy-efficient hardware.">
   <title>Saad Saleh, PhD | Research Scientist</title>
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/typewriter.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -26,7 +27,15 @@
         <p class="eyebrow">Research Scientist · imec</p>
         <h1>Saad Saleh, PhD</h1>
         <p class="pronouns">He / him</p>
-        <p class="lead">I explore the intersection of neuromorphic computing, network systems, algorithms, and computer architecture—connecting ideas across hardware and software to make computing more efficient.</p>
+        <p class="research-focus">
+          <span>Research focus:</span>
+          <span class="focus-topics">
+            <span class="visually-hidden">Brain-inspired AI, edge AI algorithms, attention-based models, neural networks, signal processing, and hardware co-design</span>
+            <span class="focus-word" aria-hidden="true">Brain-inspired AI</span>
+          </span>
+          <button class="focus-toggle" type="button" hidden>Pause animation</button>
+        </p>
+        <p class="lead">I design AI and brain-inspired algorithms for edge AI and signal processing, and explore system and hardware designs that accelerate them more energy-efficiently.</p>
         <div class="button-row">
           <a class="button" href="papers.html">Explore my research</a>
           <a class="button button-secondary" href="contact.html">Get in touch</a>
@@ -45,6 +54,10 @@
           <path class="diagram-track" d="M75 64 H126 L155 117 M285 64 H234 L205 117 M75 206 H126 L155 153 M285 206 H234 L205 153"></path>
           <path class="diagram-flow flow-a" d="M75 64 H126 L155 117 M75 206 H126 L155 153"></path>
           <path class="diagram-flow flow-b" d="M205 117 L234 64 H285 M205 153 L234 206 H285"></path>
+          <circle class="signal-packet packet-a" r="4"></circle>
+          <circle class="signal-packet packet-b" r="4"></circle>
+          <circle class="signal-packet packet-c" r="4"></circle>
+          <circle class="signal-packet packet-d" r="4"></circle>
           <rect class="diagram-chip" x="143" y="98" width="74" height="74" rx="14"></rect>
           <rect class="diagram-chip-inner" x="156" y="111" width="48" height="48" rx="7"></rect>
           <path class="diagram-circuit" d="M168 125 H192 M168 135 H192 M168 145 H192"></path>
@@ -53,8 +66,8 @@
           <circle class="diagram-point point-c" cx="75" cy="206" r="6"></circle>
           <circle class="diagram-point point-d" cx="285" cy="206" r="6"></circle>
         </svg>
-        <div class="diagram-topics" aria-label="Research areas: algorithms, network systems, neuromorphic computing, and computer architecture">
-          <span>Algorithms</span><span>Network systems</span><span>Neuromorphic computing</span><span>Computer architecture</span>
+        <div class="diagram-topics" aria-label="Research areas: attention and neural networks, signal processing, brain-inspired AI, and hardware co-design">
+          <span>Attention &amp; neural networks</span><span>Signal processing</span><span>Brain-inspired AI</span><span>Hardware co-design</span>
         </div>
       </div>
     </section>
@@ -71,7 +84,7 @@
         <article class="card">
           <p class="eyebrow">Industry and internal research</p>
           <h3>Low-power edge AI and computing chips</h3>
-          <p>I contribute to imec’s internal next-generation low-power edge AI platforms and work with major technology customers on the US West Coast and in Asia on low-power unconventional computing chips. I also design brain-inspired AI algorithms and support customer-funded UWB and Wi-Fi signal processing projects. Customer names are confidential.</p>
+          <p>I contribute to imec’s internal next-generation low-power edge AI platforms and work with major technology customers on the US West Coast and in Asia on low-power unconventional computing chips. I also design brain-inspired AI algorithms and support UWB and Wi-Fi signal processing projects. Customer names are confidential.</p>
           <a class="text-link" href="projects.html#industry">Explore industry research <span aria-hidden="true">→</span></a>
         </article>
         <article class="card">
@@ -89,7 +102,7 @@
       <article class="card">
         <p class="eyebrow">About</p>
         <h2>Research profile</h2>
-        <p>I am a Dutch national and a Research Scientist at <a href="https://www.imec-int.com/en">imec</a>. My work explores software–hardware co-design for neuromorphic and unconventional computing, including algorithms and architectures for energy-efficient systems. I design next-generation AI algorithms inspired by the brain, exploring memory, sparsity, and event-driven processing to enable more capable intelligence.</p>
+        <p>I am a Dutch national and a Research Scientist at <a href="https://www.imec-int.com/en">imec</a>. I develop algorithms for edge AI and signal processing, including attention-based models, convolutional and fully connected neural networks, and brain-inspired approaches involving memory, sparsity, and event-driven processing. I also investigate system and hardware designs to accelerate these algorithms and improve their energy efficiency.</p>
         <p>I received a PhD in Computer Science from the University of Groningen. My earlier research spans network systems, algorithms, data analysis, and in-network computing. I have published more than 20 articles in IEEE and ACM venues.</p>
         <p>My work also includes industry collaborations on edge AI and mentoring Master’s and PhD researchers across universities.</p>
         <a class="text-link" href="experience.html">More about my background <span aria-hidden="true">→</span></a>
@@ -99,16 +112,16 @@
         <h2>Topics I explore</h2>
         <ul class="tag-list">
           <li>Neuromorphic computing</li>
-          <li>Computer architecture</li>
-          <li>Network systems</li>
-          <li>In-network computing</li>
-          <li>Algorithms</li>
+          <li>Edge AI algorithms</li>
+          <li>Attention-based models and neural networks</li>
+          <li>Algorithm–hardware co-design</li>
+          <li>Energy-efficient acceleration</li>
           <li>Brain-inspired AI</li>
           <li>UWB and Wi-Fi signal processing</li>
           <li>Memristor-based computing</li>
         </ul>
         <figure class="imec-photo">
-          <img src="assets/imec.jpg" alt="An imec building" width="1536" height="768" loading="lazy">
+          <span class="imec-photo-frame"><img src="assets/imec.jpg" alt="An imec building" width="1536" height="768" loading="lazy"></span>
           <figcaption>imec</figcaption>
         </figure>
       </article>
@@ -140,6 +153,7 @@
         <div>
           <p class="eyebrow">Selected work</p>
           <h2>Featured publications</h2>
+          <p>Selected from my earlier research.</p>
         </div>
         <a class="text-link" href="papers.html">All publications <span aria-hidden="true">→</span></a>
       </div>

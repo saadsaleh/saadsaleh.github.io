@@ -1,5 +1,6 @@
 const focusWord = document.querySelector(".focus-word");
 const focusToggle = document.querySelector(".focus-toggle");
+const heroVisual = document.querySelector(".hero-visual");
 const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
 const topics = [
   "Brain-inspired AI",
@@ -38,12 +39,14 @@ function pause() {
   characterCount = topics[topicIndex].length;
   deleting = true;
   focusWord.classList.remove("is-typing");
-  focusToggle.textContent = "Resume animation";
+  heroVisual.classList.add("animation-paused");
+  focusToggle.textContent = "Resume animations";
 }
 
 function resume() {
   focusWord.classList.add("is-typing");
-  focusToggle.textContent = "Pause animation";
+  heroVisual.classList.remove("animation-paused");
+  focusToggle.textContent = "Pause animations";
   timer = setTimeout(tick, 2200);
 }
 

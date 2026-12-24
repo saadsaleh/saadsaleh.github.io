@@ -169,6 +169,41 @@ main {
   animation: rise-in 650ms ease-out both;
 }
 
+.hero-identity {
+  margin-bottom: 1.2rem;
+  display: grid;
+  grid-template-columns: clamp(88px, 12vw, 136px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(14px, 2vw, 24px);
+}
+
+.hero-portrait-frame {
+  width: 100%;
+  overflow: hidden;
+  border: 3px solid #fff;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px #b8dcd1, 0 12px 30px rgba(23, 55, 48, 0.14);
+}
+
+.hero-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: scale(1.06);
+}
+
+.hero-identity h1 {
+  font-size: clamp(2.1rem, 4vw, 3.85rem);
+}
+
+.hero-identity .pronouns {
+  margin-bottom: 0.65rem;
+}
+
+.hero-identity .nationality {
+  margin-bottom: 0;
+}
+
 .eyebrow {
   margin-bottom: 0.65rem;
   color: var(--accent);
@@ -462,6 +497,19 @@ main {
 .application-list li:nth-child(4) .application-icon { animation-delay: -2.7s; }
 
 @media (max-width: 400px) {
+  .hero-identity {
+    grid-template-columns: 78px minmax(0, 1fr);
+  }
+
+  .hero-identity h1 {
+    font-size: clamp(1.7rem, 8vw, 2rem);
+  }
+
+  .hero-identity .eyebrow {
+    font-size: 0.67rem;
+    letter-spacing: 0.08em;
+  }
+
   .application-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;

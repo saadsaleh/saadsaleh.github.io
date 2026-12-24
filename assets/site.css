@@ -172,7 +172,7 @@ main {
 .hero-identity {
   margin-bottom: 1.2rem;
   display: grid;
-  grid-template-columns: clamp(88px, 12vw, 136px) minmax(0, 1fr);
+  grid-template-columns: clamp(110px, 15vw, 180px) minmax(0, 1fr);
   align-items: center;
   gap: clamp(14px, 2vw, 24px);
 }
@@ -193,7 +193,7 @@ main {
 }
 
 .hero-identity h1 {
-  font-size: clamp(2.1rem, 4vw, 3.85rem);
+  font-size: clamp(2rem, 4vw, 3.4rem);
 }
 
 .hero-identity .pronouns {
@@ -498,7 +498,7 @@ main {
 
 @media (max-width: 400px) {
   .hero-identity {
-    grid-template-columns: 78px minmax(0, 1fr);
+    grid-template-columns: clamp(88px, 26vw, 104px) minmax(0, 1fr);
   }
 
   .hero-identity h1 {

@@ -246,7 +246,8 @@ main {
   outline-offset: 3px;
 }
 
-.visually-hidden {
+.visually-hidden,
+.focus-toggle:not(:focus-visible) {
   position: absolute;
   width: 1px;
   height: 1px;

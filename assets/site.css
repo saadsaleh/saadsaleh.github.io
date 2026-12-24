@@ -184,6 +184,31 @@ main {
   font-size: 0.95rem;
 }
 
+.nationality {
+  width: fit-content;
+  margin: 0 0 1rem;
+  padding: 4px 11px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #cfe7de;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  color: var(--accent-dark);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.dutch-flag {
+  display: inline-block;
+  width: 24px;
+  height: 16px;
+  flex: 0 0 24px;
+  border: 1px solid rgba(23, 43, 53, 0.2);
+  border-radius: 2px;
+  background: linear-gradient(to bottom, #ae1c28 0 33.33%, #fff 33.33% 66.67%, #21468b 66.67% 100%);
+}
+
 .research-focus {
   display: flex;
   flex-wrap: wrap;
